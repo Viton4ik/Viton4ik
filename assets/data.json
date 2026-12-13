@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "user": {
     "login": "Viton4ik",
     "name": "Vict0r",
     "followers": 4
   },
   "totals": {
-    "public_repos": 47,
+    "public_repos": 48,
     "stars": 3,
     "forks": 0,
     "followers": 4,
     "languages": 10,
-    "years": 4.303901437371663,
-    "repos_counted_for_languages": 47,
+    "years": 4.306639288158795,
+    "repos_counted_for_languages": 48,
     "downloads": 3,
     "release_assets": 1
   },
   "language_bytes": {
-    "Python": 1383869,
+    "Python": 1413453,
     "Shell": 16740,
     "JavaScript": 10104912,
     "CSS": 800224,
@@ -35,6 +35,15 @@
     "C#": 3
   },
   "recent": [
+    {
+      "name": "global_steel_production",
+      "url": "https://github.com/Viton4ik/global_steel_production",
+      "description": "An automated, self-contained Python pipeline that renders a **40-second vertical HD (9:16, 1080x1920, 30 FPS) MP4 video**",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-12-13",
+      "homepage": "https://www.youtube.com/shorts/-V4IK8m6gEM"
+    },
     {
       "name": "global_oil_production_1950_2026",
       "url": "https://github.com/Viton4ik/global_oil_production_1950_2026",

@@ -15,12 +15,12 @@ rest of my time goes to small engineering and automation tools.
 
 | Project | What it is | Language | Last push |
 | --- | --- | --- | --- |
+| [2026.11.02_global_trade_empires](https://github.com/Viton4ik/2026.11.02_global_trade_empires) | — | Python | 2026-12-16 |
 | [global_steel_production](https://github.com/Viton4ik/global_steel_production) | An automated, self-contained Python pipeline that renders a **40-second vertical HD (9:16… | Python | 2026-12-13 |
 | [global_oil_production_1950_2026](https://github.com/Viton4ik/global_oil_production_1950_2026) | Black Gold: Global Crude Oil Production (1950 – Oct 2026) \| Beveled 3D Bar Chart Race | Python | 2026-11-25 |
 | [Gas_Storage_2010_2026_Project](https://github.com/Viton4ik/Gas_Storage_2010_2026_Project) | Gas in storage: data and visual review proj | Python | 2026-11-20 |
 | [Grand_Theft_Atlas_GTA_maps](https://github.com/Viton4ik/Grand_Theft_Atlas_GTA_maps) | Motion documentary (EN) about the evolution of GTA maps. Own WebGL engine (Three.js), det… | JavaScript | 2026-11-19 |
 | [global_nuclear_power_1965_2026_shorts](https://github.com/Viton4ik/global_nuclear_power_1965_2026_shorts) | Nuclear Power Race: Global Atomic Electricity Generation (1965 – Oct 2026) | Python | 2026-11-18 |
-| [SOUND_proj](https://github.com/Viton4ik/SOUND_proj) | SOUND / A FIELD IN MOTION - animated version v03 | Python | 2026-11-17 |
 
 <sub>Updated automatically on 2026-12-16.</sub>
 

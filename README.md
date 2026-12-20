@@ -22,7 +22,7 @@ rest of my time goes to small engineering and automation tools.
 | [Grand_Theft_Atlas_GTA_maps](https://github.com/Viton4ik/Grand_Theft_Atlas_GTA_maps) | Motion documentary (EN) about the evolution of GTA maps. Own WebGL engine (Three.js), det… | JavaScript | 2026-11-19 |
 | [global_nuclear_power_1965_2026_shorts](https://github.com/Viton4ik/global_nuclear_power_1965_2026_shorts) | Nuclear Power Race: Global Atomic Electricity Generation (1965 – Oct 2026) | Python | 2026-11-18 |
 
-<sub>Updated automatically on 2026-12-19.</sub>
+<sub>Updated automatically on 2026-12-20.</sub>
 
 <!-- RECENT:END -->
 

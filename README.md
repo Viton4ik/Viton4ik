@@ -15,14 +15,14 @@ rest of my time goes to small engineering and automation tools.
 
 | Project | What it is | Language | Last push |
 | --- | --- | --- | --- |
+| [sf-transit-sfo](https://github.com/Viton4ik/sf-transit-sfo) | Animated transit maps of San Francisco, the SFO BART connection, and the Central Subway b… | Python | 2026-12-21 |
 | [2026.11.02_global_trade_empires](https://github.com/Viton4ik/2026.11.02_global_trade_empires) | — | Python | 2026-12-16 |
 | [global_steel_production](https://github.com/Viton4ik/global_steel_production) | An automated, self-contained Python pipeline that renders a **40-second vertical HD (9:16… | Python | 2026-12-13 |
 | [global_oil_production_1950_2026](https://github.com/Viton4ik/global_oil_production_1950_2026) | Black Gold: Global Crude Oil Production (1950 – Oct 2026) \| Beveled 3D Bar Chart Race | Python | 2026-11-25 |
 | [Gas_Storage_2010_2026_Project](https://github.com/Viton4ik/Gas_Storage_2010_2026_Project) | Gas in storage: data and visual review proj | Python | 2026-11-20 |
 | [Grand_Theft_Atlas_GTA_maps](https://github.com/Viton4ik/Grand_Theft_Atlas_GTA_maps) | Motion documentary (EN) about the evolution of GTA maps. Own WebGL engine (Three.js), det… | JavaScript | 2026-11-19 |
-| [global_nuclear_power_1965_2026_shorts](https://github.com/Viton4ik/global_nuclear_power_1965_2026_shorts) | Nuclear Power Race: Global Atomic Electricity Generation (1965 – Oct 2026) | Python | 2026-11-18 |
 
-<sub>Updated automatically on 2026-12-20.</sub>
+<sub>Updated automatically on 2026-12-21.</sub>
 
 <!-- RECENT:END -->
 

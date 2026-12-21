@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "user": {
     "login": "Viton4ik",
     "name": "Vict0r",
     "followers": 4
   },
   "totals": {
-    "public_repos": 49,
+    "public_repos": 50,
     "stars": 3,
     "forks": 0,
     "followers": 4,
     "languages": 10,
-    "years": 4.323066392881588,
-    "repos_counted_for_languages": 49,
+    "years": 4.32580424366872,
+    "repos_counted_for_languages": 50,
     "downloads": 3,
     "release_assets": 1
   },
   "language_bytes": {
-    "Python": 1444434,
+    "Python": 1506967,
     "Shell": 16740,
     "JavaScript": 10104912,
     "CSS": 800224,
@@ -35,6 +35,15 @@
     "C#": 3
   },
   "recent": [
+    {
+      "name": "sf-transit-sfo",
+      "url": "https://github.com/Viton4ik/sf-transit-sfo",
+      "description": "Animated transit maps of San Francisco, the SFO BART connection, and the Central Subway before and after rerouting.",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-12-21",
+      "homepage": "https://www.youtube.com/shorts/vP4nheOoD7Q"
+    },
     {
       "name": "2026.11.02_global_trade_empires",
       "url": "https://github.com/Viton4ik/2026.11.02_global_trade_empires",

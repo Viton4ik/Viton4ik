@@ -22,7 +22,7 @@ rest of my time goes to small engineering and automation tools.
 | [global_oil_production_1950_2026](https://github.com/Viton4ik/global_oil_production_1950_2026) | Black Gold: Global Crude Oil Production (1950 – Oct 2026) \| Beveled 3D Bar Chart Race | Python | 2026-11-25 |
 | [Gas_Storage_2010_2026_Project](https://github.com/Viton4ik/Gas_Storage_2010_2026_Project) | Gas in storage: data and visual review proj | Python | 2026-11-20 |
 
-<sub>Updated automatically on 2026-12-23.</sub>
+<sub>Updated automatically on 2026-12-24.</sub>
 
 <!-- RECENT:END -->
 

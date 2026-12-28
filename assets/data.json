@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "user": {
     "login": "Viton4ik",
     "name": "Vict0r",
     "followers": 4
   },
   "totals": {
-    "public_repos": 51,
+    "public_repos": 52,
     "stars": 3,
     "forks": 0,
     "followers": 4,
     "languages": 10,
-    "years": 4.342231348391513,
-    "repos_counted_for_languages": 51,
+    "years": 4.344969199178645,
+    "repos_counted_for_languages": 52,
     "downloads": 3,
     "release_assets": 1
   },
   "language_bytes": {
-    "Python": 1506967,
+    "Python": 1521379,
     "JavaScript": 10308486,
     "CSS": 815644,
     "HTML": 655621,
@@ -35,6 +35,15 @@
     "C#": 3
   },
   "recent": [
+    {
+      "name": "divorce_race_3d_builder",
+      "url": "https://github.com/Viton4ik/divorce_race_3d_builder",
+      "description": "Divorce counts | 1948 - September 2026",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-12-28",
+      "homepage": "https://www.youtube.com/shorts/Fc_yfcRK-D0"
+    },
     {
       "name": "CRUDE-How-Oil-Is-Produced",
       "url": "https://github.com/Viton4ik/CRUDE-How-Oil-Is-Produced",

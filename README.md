@@ -22,7 +22,7 @@ rest of my time goes to small engineering and automation tools.
 | [global_steel_production](https://github.com/Viton4ik/global_steel_production) | An automated, self-contained Python pipeline that renders a **40-second vertical HD (9:16… | Python | 2026-12-13 |
 | [global_oil_production_1950_2026](https://github.com/Viton4ik/global_oil_production_1950_2026) | Black Gold: Global Crude Oil Production (1950 – Oct 2026) \| Beveled 3D Bar Chart Race | Python | 2026-11-25 |
 
-<sub>Updated automatically on 2027-01-01.</sub>
+<sub>Updated automatically on 2027-01-02.</sub>
 
 <!-- RECENT:END -->
 
